@@ -1,0 +1,23 @@
+{
+  "$schema": "./skill-quality-baseline.schema.json",
+  "schemaVersion": 1,
+  "scope": "ratchet-current-structural-debt-without-claiming-semantic-verification",
+  "structureInvalid": 180,
+  "disclosureWarnings": 592,
+  "executionReviewRequired": 177,
+  "issueCounts": {
+    "description-missing-trigger": 269,
+    "description-over-180": 321,
+    "invalid-frontmatter-yaml": 35,
+    "link-outside-repository": 7,
+    "missing-frontmatter": 39,
+    "name-folder-mismatch": 71,
+    "over-500-lines": 56,
+    "personal-absolute-path": 55,
+    "scripts-without-test-evidence": 176,
+    "unmentioned-assets": 10,
+    "unmentioned-references": 54,
+    "unmentioned-scripts": 77,
+    "unresolved-local-link": 35
+  }
+}

@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "scope": "reviewed-project-original-skills",
+  "generatedFrom": "config/skill-provenance.json",
+  "inventoryCount": 65,
+  "categories": [
+    {
+      "id": "ai-agents-orchestration",
+      "name": "AI Agents & Orchestration",
+      "emoji": "🤖",
+      "count": 3
+    },
+    {
+      "id": "software-engineering",
+      "name": "Software Engineering",
+      "emoji": "💻",
+      "count": 1
+    },
+    {
+      "id": "cloud-devops-reliability",
+      "name": "Cloud, DevOps & Reliability",
+      "emoji": "☁️",
+      "count": 2
+    },
+    {
+      "id": "data-analytics-research",
+      "name": "Data, Analytics & Research",
+      "emoji": "📊",
+      "count": 1
+    },
+    {
+      "id": "security-privacy-legal",
+      "name": "Security, Privacy & Legal",
+      "emoji": "🛡️",
+      "count": 2
+    },
+    {
+      "id": "marketing-seo-growth",
+      "name": "Marketing, SEO & Growth",
+      "emoji": "📈",
+      "count": 1
+    },
+    {
+      "id": "content-media-publishing",
+      "name": "Content, Media & Publishing",
+      "emoji": "✍️",
+      "count": 17
+    },
+    {
+      "id": "sales-crm-customer-success",
+      "name": "Sales, CRM & Customer Success",
+      "emoji": "🤝",
+      "count": 1
+    },
+    {
+      "id": "finance-trading-markets",
+      "name": "Finance, Trading & Markets",
+      "emoji": "💹",
+      "count": 14
+    },
+    {
+      "id": "business-operations-strategy",
+      "name": "Business Operations & Strategy",
+      "emoji": "🧭",
+      "count": 2
+    },
+    {
+      "id": "chinese-platform-workflows",
+      "name": "Chinese Platform Workflows",
+      "emoji": "🇨🇳",
+      "count": 18
+    },
+    {
+      "id": "general-utilities",
+      "name": "Specialized Domains & Utilities",
+      "emoji": "🧰",
+      "count": 3
+    }
+  ],
+  "skills": [
+    {
+      "skill_id": "5minbtc",
+      "path": "skills/5minbtc/SKILL.md",
+      "description": "BTC 5分钟K线实时方向预测 + 币安预测市场错价套利(paper)。v6.0 真OFI驱动: 方向由当前K线原生 in-candle OFI 净流一票决定(ofi_n=2*(tb/v)-1, REST klines[9] 聚合, 零WS依赖; WS ofi.json 做新鲜度反转保护与交叉校准), 概率=P(close>open|ofi)…",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "aae3f692c9dedb348e35da534026281e73ebc30c",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "a-fund-monitor",
+      "path": "skills/a-fund-monitor/SKILL.md",
+      "description": "A股基金净值监控：盘中实时估值 + 盘后实际净值，定时推送到 Telegram。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "7e00aecbde32547c655e8808effab24b5da72294",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "a-share-analysis",
+      "path": "skills/a-share-analysis/SKILL.md",
+      "description": "A 股量化投资分析：分析个股、精选标的、盘前情报、主线复盘与日报生成。需要评估 A 股个股或当日市场主线时使用；不构成投资建议，不用于自动下单。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "229ab60c514300dd79472828441c7e9eac24ee66",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "agent-qa",
+      "path": "skills/agent-qa/SKILL.md",
+      "description": "Application testing with agent-qa. Use when running selected web or mobile regressions, reviewing recorded failures, or tracing memidex hints in a configured agent-qa project.",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "39c8fe8a371852a75093d299b0cf5c27a0e78708",
+      "category_id": "software-engineering"
+    },
+    {
+      "skill_id": "agent-team-orchestration",
+      "path": "skills/agent-team-orchestration/SKILL.md",
+      "description": "Orchestrate multi-agent teams with defined roles, task lifecycles, handoff protocols, and review workflows. Use when: (1) Setting up a team of 2+ agents with different…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "5eff0c25e2c8428f84f3d7290a3a14aae4ccb542",
+      "category_id": "ai-agents-orchestration"
+    },
+    {
+      "skill_id": "ai-trader-arena",
+      "path": "skills/ai-trader-arena/SKILL.md",
+      "description": "AI trading arena, 模型竞技, 多模型交易, trading competition, historical replay, MCP trading, ai4trade",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "98034e2fa64ab7d5ce14cddd0bae71be66b3428d",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "ashare-auction-analysis",
+      "path": "skills/ashare-auction-analysis/SKILL.md",
+      "description": "Use when 分析A股集合竞价（9:15-9:25）、开盘跳空、盘口五档，判断当日走势与操作。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "823cff2c0974dc9a9e2168a983703cf979165c82",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "ashare-volume-resonance-analysis",
+      "path": "skills/ashare-volume-resonance-analysis/SKILL.md",
+      "description": "Use when 判断个股/板块量能是否真共振（时间/结构/节奏/量价四轴+共振度打分）。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "823cff2c0974dc9a9e2168a983703cf979165c82",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "bb-scalper",
+      "path": "skills/bb-scalper/SKILL.md",
+      "description": "BB 双向套利策略：加密合约 10x 杠杆布林带均值回归。布林带收窄=横盘→在下轨买、上轨卖；三重过滤器(1h趋势/RSI/BB甜区)确认碗平放，轨对轨止盈(RR…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "a3b942f64e1535103fc569f769ba6de07b5f385f",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "binance-square",
+      "path": "skills/binance-square/SKILL.md",
+      "description": "币安广场合约投机雷达 v5：以最近24小时专业交易帖为主要证据，回源核验帖子， 联合币安公共合约行情、4周期K线、布林带、ATR、量能和RR，生成可审计的本地影子报告。 触发词：币安广场、扫描币安、binance square、合约机会、交易信号雷达、4小时雷达",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "da4e86d351b5c8d0c3d5b2a81602b93de24fe605",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "btc-5min-scalper",
+      "path": "skills/btc-5min-scalper/SKILL.md",
+      "description": "BTC 5-minute Up/Down paper trading on Polymarket. Scans Binance 1m candles for momentum/mean-reversion/volume signals, makes virtual trades on Polymarket 5-min markets, tracks…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "6255c784f984d4ce19b78da22fcd0a0331a531f8",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "chip-peak-and-screening-methods",
+      "path": "skills/chip-peak-and-screening-methods/SKILL.md",
+      "description": "筹码峰分析 + 三套选股法（三步漏斗/真龙识别/一夜持股）+ 回测校准数据。Use when 看筹码分布、判断支撑压力、按条件筛股。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "823cff2c0974dc9a9e2168a983703cf979165c82",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "content-cover-gen",
+      "path": "skills/content-cover-gen/SKILL.md",
+      "description": "内容驱动封面生成:从文章标题/核心观点自动生成视觉隐喻提示词,调用 relay-image-gen 出图。 每张封面3秒内传达文章核心观点,杜绝通用背景。 支持小红书(3:4)、抖音(9:16)、公众号(16:9)、知识星球(1:1)、掘金(16:9)。 触发:'生成封面'、'封面生成'、'cover'、'thumbnail'、'封面图'、'缩略图'。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "content-illustration-strategy",
+      "path": "skills/content-illustration-strategy/SKILL.md",
+      "description": "文章配图决策 skill：根据文章内容判断该配什么图、图从哪里来、什么时候该用 Telegram 真实对话截图，什么时候该用工具界面图、官网图、生成插图或流程图。 适用于公众号、小红书长图文、知识星球、掘金、博客等内容配图。触发词包括：'配图'、'插图'、'素材图'、'这篇文章该配什么图'、'截图进素材库'、'给这篇稿子补图'、'根据内容选图'。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "content-typography",
+      "path": "skills/content-typography/SKILL.md",
+      "description": "这不是“选个字体” skill。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "cross-platform-poster",
+      "path": "skills/cross-platform-poster/SKILL.md",
+      "description": "Publish one piece of content across MoltX, Twitter/X, Discord, and Telegram",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dcd0591e668a878a8e3f640f561da72ea68d81ac",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daily-douyin-content",
+      "path": "skills/daily-douyin-content/SKILL.md",
+      "description": "你是 CCO，Daniel Li 的内容 Agent。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "daily-gzh-content",
+      "path": "skills/daily-gzh-content/SKILL.md",
+      "description": "公众号每日内容生产：选题→创作→素材生成→质量检查→保存→发布草稿",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "daily-xhs-content",
+      "path": "skills/daily-xhs-content/SKILL.md",
+      "description": "你是 CCO，Daniel Li 的内容 Agent。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "daniel-aesthetic-director",
+      "path": "skills/daniel-aesthetic-director/SKILL.md",
+      "description": "将主题、内容或品牌意图转化为有审美依据、可执行、可迭代的视觉方向与生成式图像提示词。适用于选择艺术/摄影/设计/东方美学/3D 风格，分析参考图，设计封面、海报、品牌视觉、产品图、插画或概念图，为 Midjourney、SDXL、GPT Image、即梦等模型生成提示词，以及解决“画面好看但不对题”“风格堆砌”“多张图不统一”等问题。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "d887131448eaa2945f755d5c3e26835aceb6b57d",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-auto-publish",
+      "path": "skills/daniel-auto-publish/SKILL.md",
+      "description": "通过用户自有的真实浏览器和 Computer Use，安全辅助抖音、小红书、快手、微信视频号、哔哩哔哩、YouTube、TikTok 与百家号的视频、图文或公众号文章发布。用于选择图文排版模板、生成并预览图片卡片或微信…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dff8b4bdbeabb658bad0c4b75d173b60b91bd7ca",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-content-writing-style",
+      "path": "skills/daniel-content-writing-style/SKILL.md",
+      "description": "为明确以 A.A 身份发布的文章、教程、复盘或视频脚本建立证据账本并起草、改写或审稿；仅在当前核心版本获明确批准后，调用一个平台专业 Subagent 适配并由主 Agent 回审。不用于其他作者、纯选题或增长研究、摘要、发布或外部操作。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "fae719b01d91c35e2d20f339b3ea8d727fff6c81",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-new-media-ops",
+      "path": "skills/daniel-new-media-ops/SKILL.md",
+      "description": "路由 Daniel 新媒体内容从选题、写作、视觉化、视频制作到多平台草稿与发布核验。适用于用户要求制作或分发 Daniel 品牌内容时；单纯文案润色优先直接使用 daniel-writer。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dff8b4bdbeabb658bad0c4b75d173b60b91bd7ca",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-self-media-top-mindset",
+      "path": "skills/daniel-self-media-top-mindset/SKILL.md",
+      "description": "将 Daniel 的利他、真实藏露、情绪纪律、需求聚焦与商业闭环心法应用到自媒体决策。凡涉及 Daniel 个人 IP 的定位、选题、写稿、脚本、封面、跨平台改编、发布规划、增长、变现或复盘时必须先使用；不用于保证爆款、虚构经历、泄露隐私或自动发布。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dff8b4bdbeabb658bad0c4b75d173b60b91bd7ca",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-wechat-writing",
+      "path": "skills/daniel-wechat-writing/SKILL.md",
+      "description": "微信公众号 AI 论文解读类爆款文章的写作 skill。对标新智元/机器之心/量子位， 从论文 arXiv 链接或主题出发，端到端产出可直接复制到公众号后台的成稿。 触发词：\"解读这篇论文\"、\"论文推文\"、\"AI论文公众号\"、\"arXiv 写公众号\"、 \"把论文改成公众号\"、\"paper explainer\"。 适用：arXiv…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dff8b4bdbeabb658bad0c4b75d173b60b91bd7ca",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "daniel-writer",
+      "path": "skills/daniel-writer/SKILL.md",
+      "description": "Daniel 的统一创作入口：按品牌、证据、声音和人机分工合同，完成选题、母故事、项目内容工作包、微信公众号、X、小红书、B站、知乎、抖音的起草改写与平台适配，并生成获批短视频脚本的本地制作交接和技术候选。适用于 AI、Agent、工具实测、教程、失败复盘、创作反思、图文卡片、口播分镜与跨平台内容生产。正式 Daniel…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dff8b4bdbeabb658bad0c4b75d173b60b91bd7ca",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-x-writer",
+      "path": "skills/daniel-x-writer/SKILL.md",
+      "description": "Use for concise Chinese X/Twitter posts in Daniel's first-person voice, mixing human tension, numerical evidence, explicit decision rules, and a sharp reflective ending.",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "2f733c5f97c7783c314878b5b3ea3ed39117c9ab",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "daniel-xhs-writing",
+      "path": "skills/daniel-xhs-writing/SKILL.md",
+      "description": "小红书图文写作：选题、标题、封面、正文、标签与公众号长文改写。需要把素材或长文做成可发布的小红书图文时使用；不用于保证爆火、伪造亲历、自动发布或刷量。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dff8b4bdbeabb658bad0c4b75d173b60b91bd7ca",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "data-contract-quality-governance",
+      "path": "skills/data-contract-quality-governance/SKILL.md",
+      "description": "为共享数据集、事件流、指标、主数据或数据产品设计可审查的数据治理方案，覆盖数据契约、质量维度与 SLO、字段到消费端血缘、语义和主数据、隐私与用途限制、保留删除、质量事故、模式演进和退役。用于新数据产品上线、生产者与消费者契约、指标口径冲突、数据质量评审、血缘与影响分析、隐私生命周期审查；不用于直接抓取数据、连接生产库、修改管线或处理真实个人数据。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "security-privacy-legal"
+    },
+    {
+      "skill_id": "douyin-creator",
+      "path": "skills/douyin-creator/SKILL.md",
+      "description": "douyin-creator",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "3ab7cdfc8db464b3cc6fdc4775d70d4bf1e32fa1",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "douyin-publisher",
+      "path": "skills/douyin-publisher/SKILL.md",
+      "description": "抖音图文/视频发布（OpenClaw Browser 自动化）：登录检测→内容校验→上传页导航→填标题/正文→上传封面+素材→暂存离开。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "49c10e92ab14f748639832d66e382c58b57edd9a",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "douyin-smart-publish",
+      "path": "skills/douyin-smart-publish/SKILL.md",
+      "description": "抖音创作者平台智能发布（视频/图文）：内容适配→上传→填描述/#话题→封面→存草稿→截图回传确认。默认只存草稿；只有在 Daniel 明确确认后才允许点击发布。覆盖标题(≤55字)、描述(建议≤200字)、#话题标签(3-5个)、封面设置、定时发布、可见性、合拍/下载开关。Playwright 自动化。触发：'发抖音'、'抖音发布'、'douyin…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "3ab7cdfc8db464b3cc6fdc4775d70d4bf1e32fa1",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "douyin-video-analyst",
+      "path": "skills/douyin-video-analyst/SKILL.md",
+      "description": "抖音账号视频批量采集与文案分析工作流。当用户提供抖音账号主页链接、要求抓取最新 N 条视频链接、提取视频文案（语音转文字）、或对视频内容进行总结归纳时，激活此 skill。依赖 browser 工具（抓取视频列表）和 mcporter + douyin-mcp（文案提取）。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "1fe622cfc8a11e255c340e06c0fd51baf80a49f2",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "editorial-content-system",
+      "path": "skills/editorial-content-system/SKILL.md",
+      "description": "为组织设计或审计内容战略、编辑组合、内容 brief、主张来源与素材权利清单、生产质量门、发布交接和实验复盘。适用于搭建可持续内容生产系统、定义编辑标准、治理多渠道母版和修复内容流程失控；不用于只改一句文案、决定营销投放/渠道增长、登录账号或自动发布内容。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "executive-decision-system",
+      "path": "skills/executive-decision-system/SKILL.md",
+      "description": "将模糊的公司级议题转成可追溯的战略选择、资源配置和复查机制。用于重大方向选择、业务组合取舍、跨职能优先级冲突、进入或退出市场、年度或季度重点决策；不用于日常项目排期、流程优化、专业领域定论或对已完成工作的独立验收。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "business-operations-strategy"
+    },
+    {
+      "skill_id": "financial-planning-and-analysis",
+      "path": "skills/financial-planning-and-analysis/SKILL.md",
+      "description": "为经营决策建立可复算的预算、滚动预测、现金跑道、三表连接、单位经济、实际预算差异、情景敏感性和资本配置备忘录。适用于业务规划、资源分配、定价经济性与下行评估；不用于代替会计税务审计意见、个人化投资建议、保证收益融资估值，或执行付款、转账、交易、借贷、开户和报税。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "incident-command-and-review",
+      "path": "skills/incident-command-and-review/SKILL.md",
+      "description": "建立只读事件态势、明确指挥角色、组织决策节奏、定义恢复标准，并在稳定后完成无责复盘与纠正措施复验。用于服务异常、业务中断、安全或数据事件的协调与复盘；不用于直接修改生产环境、部署修复、使用凭证、对外通知、替技术负责人诊断实现，或未经人类批准执行任何高风险动作。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "cloud-devops-reliability"
+    },
+    {
+      "skill_id": "independent-assurance-gate",
+      "path": "skills/independent-assurance-gate/SKILL.md",
+      "description": "独立审查重要完成声明，建立声明—证据映射，寻找反例，校准严重度并给出通过、有条件通过、阻断或待验证结论。用于发布前验收、高风险变更、跨角色交付、外部结果声明和整改复验；不用于审查者自己的主要实现、替领域负责人设计方案、替 CEO 作资源取舍或替人类接受现实风险。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "business-operations-strategy"
+    },
+    {
+      "skill_id": "jimeng-digital-human",
+      "path": "skills/jimeng-digital-human/SKILL.md",
+      "description": "即梦AI数字人视频生成全流程自动化。通过浏览器自动化操控 jimeng.jianying.com 数字人界面，完成角色上传、音色选择、台词填入、视频生成和下载。触发场景：用户需要生成数字人视频、即梦数字人、AI数字人口播视频、数字人视频制作。依赖 jimeng-login skill 处理登录。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "02262c4ef67b43de4622652f0c10a4718ed3715d",
+      "category_id": "general-utilities"
+    },
+    {
+      "skill_id": "jimeng-login",
+      "path": "skills/jimeng-login/SKILL.md",
+      "description": "即梦AI平台(jimeng.jianying.com)浏览器登录。当需要操作即梦数字人、视频生成等功能前检测到未登录时触发。处理协议同意、抖音OAuth扫码、登录态持久化。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "02262c4ef67b43de4622652f0c10a4718ed3715d",
+      "category_id": "general-utilities"
+    },
+    {
+      "skill_id": "jimeng-storyboard",
+      "path": "skills/jimeng-storyboard/SKILL.md",
+      "description": "将口播视频剧本拆解为即梦AI数字人平台的分镜头脚本。输出格式为每个镜头的角色说（台词）和动作描述（镜头语言/数字人动作），适配即梦 jimeng.jianying.com 数字人视频生成界面。触发场景：用户需要生成口播视频分镜、数字人视频剧本拆解、即梦分镜脚本、短视频口播脚本分镜、数字人台词加动作拆分。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "02262c4ef67b43de4622652f0c10a4718ed3715d",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "legal-issue-spotting",
+      "path": "skills/legal-issue-spotting/SKILL.md",
+      "description": "按主体、司法辖区、事实和时间识别合同、隐私、知识产权、消费者、广告、劳动、公司治理或跨境事项的法律问题，形成权威依据、风险选项、残余风险和当地专业律师交接包。适用于行动前法律风险初筛与法务 intake；不用于出具正式法律意见、替代律师、保证合法合规、代表客户、签署发送合同或执行备案申报。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "security-privacy-legal"
+    },
+    {
+      "skill_id": "main-force-prelaunch-pattern",
+      "path": "skills/main-force-prelaunch-pattern/SKILL.md",
+      "description": "A股主力拉升前\"五步曲\"识别与伏击。Use when 找起涨前的票、判断地量是否见底、需要观察期+确认启动机制。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "823cff2c0974dc9a9e2168a983703cf979165c82",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "meta-cognition",
+      "path": "skills/meta-cognition/SKILL.md",
+      "description": "Meta-cognitive framing for analyze-before-doing, ownership routing, risk gating, minimum-closure planning, and retrospective extraction in multi-agent work. Use when the user…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "8b4010dd6c07cb9809363bd7e733fce70e2992ca",
+      "category_id": "ai-agents-orchestration"
+    },
+    {
+      "skill_id": "operating-cadence-and-flow",
+      "path": "skills/operating-cadence-and-flow/SKILL.md",
+      "description": "把已确认的战略或经营目标转成端到端价值流、责任接口、产能约束、运营节奏和异常恢复机制。用于跨团队交付卡顿、责任不清、等待返工过多、运营指标失效、重复流程需要标准化；不用于重新选择公司战略、替专业角色设计方案、一次性简单任务或独立批准完成声明。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "general-utilities"
+    },
+    {
+      "skill_id": "orchestrate-agi-super-team",
+      "path": "skills/orchestrate-agi-super-team/SKILL.md",
+      "description": "按 Team→C-suite→Skills/直属 Subagents→Governor→CEO→人工批准契约编排 AGI Super Team。适用于用户要求跨职能团队、专家委派、独立复核，或需在 Claude Code、Codex、OpenClaw、Hermes 中选择真实执行方式；单领域一步任务不要启用。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "44e0092bcf4f02d1c6c59154a709cde313019cb5",
+      "category_id": "ai-agents-orchestration"
+    },
+    {
+      "skill_id": "positioning-growth-experiment-system",
+      "path": "skills/positioning-growth-experiment-system/SKILL.md",
+      "description": "基于真实市场、受众与产品证据设计定位、信息架构、渠道组合、增长实验和增量测量。用于市场细分、品牌定位、价值主张、渠道选择、活动实验、SEO/GEO 方向、归因复盘或扩张/停止决策；不要用于直接制作大量内容、自动发布、投放广告、群发消息、购买流量、修改产品事实或在证据不足时宣称 ROI、CAC 和增长因果。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "marketing-seo-growth"
+    },
+    {
+      "skill_id": "product-discovery-portfolio-governance",
+      "path": "skills/product-discovery-portfolio-governance/SKILL.md",
+      "description": "将模糊产品想法、客户请求或路线图争议转化为有证据的用户机会、产品组合取舍和阶段门决策。用于产品发现、机会评估、组合优先级、MVP 范围、路线图审查、发布前准备或继续/调整/停止决策；不要用于直接决定技术架构、营销投放、销售承诺、价格、法律结论，也不要把无研究证据的功能清单包装成产品战略。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "finance-trading-markets"
+    },
+    {
+      "skill_id": "relay-image-gen",
+      "path": "skills/relay-image-gen/SKILL.md",
+      "description": "Multi-provider image generation with automatic priority fallback. Priority: vectronode (gpt-image-2/gpt-image-2-all) → qingyun Gemini → OpenClaw image tool → relay providers.…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "relay-video-gen",
+      "path": "skills/relay-video-gen/SKILL.md",
+      "description": "Multi-provider video generation with async polling and automatic model fallback Generate short videos via relay with provider priority fallback. Google Gemini Veo 3.1 (primary,…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "cecc3e42d4b3e1cafd18ea46b82a04b990680850",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "research-evidence-synthesis",
+      "path": "skills/research-evidence-synthesis/SKILL.md",
+      "description": "为重要决策设计可证伪研究问题、检索协议、证据台账、反证矩阵、不确定性说明和带引用的综合结论。适用于比较竞争性解释、审查多来源主张、建立证据图或决定下一步研究；不用于无需研究的稳定常识、单纯数据查询、伪造来源，或未经授权购买资料、联系研究对象和访问受限内容。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "data-analytics-research"
+    },
+    {
+      "skill_id": "revenue-opportunity-governance",
+      "path": "skills/revenue-opportunity-governance/SKILL.md",
+      "description": "将销售线索和客户对话治理为有证据的发现、资格、机会阶段、方案、预测、谈判和客户成功交接。用于机会审查、发现准备、资格判断、管道复盘、提案协调、谈判准备、预测校准、失单复盘或成交后交接；不要用于自动外联、群发、写入 CRM、报价、折扣、签约、抓取个人资料、承诺产品/交期/条款，也不要把回复、会议、试用或口头兴趣冒充成交。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "sales-crm-customer-success"
+    },
+    {
+      "skill_id": "sre-reliability-governance",
+      "path": "skills/sre-reliability-governance/SKILL.md",
+      "description": "为服务或平台设计可审查的可靠性治理方案，覆盖用户旅程 SLI/SLO、错误预算政策、容量模型、依赖与故障域、韧性和恢复、事故准备、变更风险分级及验证门。用于新服务上线前可靠性评审、重大架构或迁移设计、SLO/错误预算建立与复核、容量和灾备规划、事故准备度检查；不用于直接排障、部署、修改监控或操作生产系统。",
+      "authors": [
+        "Daniel Li",
+        "AGI Super Team contributors"
+      ],
+      "creation_commit": "008bde4c0aae5e03b1c3ca46e674455ddc8c1630",
+      "category_id": "cloud-devops-reliability"
+    },
+    {
+      "skill_id": "video-merge-send",
+      "path": "skills/video-merge-send/SKILL.md",
+      "description": "合并多个分段视频为一个完整视频，并发送到飞书。使用ffmpeg拼接视频片段，支持淡入淡出转场。触发场景：用户需要合并视频片段、拼接分镜视频、视频合并后发飞书、把多个短视频合成一个、分段视频合并发送。配合 jimeng-storyboard skill 使用，完成数字人视频全流程。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "02262c4ef67b43de4622652f0c10a4718ed3715d",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "wechat-ai-radar",
+      "path": "skills/wechat-ai-radar/SKILL.md",
+      "description": "微信朋友圈AI雷达 — 自动化采集276+条朋友圈内容，通过AI视觉提取、分类分析、商机发现，生成结构化简报。支持每日定时任务，一键生成热点报告。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "d574a317e2016859349d017849f861ccef410ec2",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "wechat-article-writer",
+      "path": "skills/wechat-article-writer/SKILL.md",
+      "description": "公众号文章自动化写作流程。支持资料搜索、文章撰写、爆款标题生成、排版优化。当用户提到写公众号、微信文章、自媒体写作、爆款文章、内容创作时使用此",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dcd0591e668a878a8e3f640f561da72ea68d81ac",
+      "category_id": "content-media-publishing"
+    },
+    {
+      "skill_id": "wechat-channel",
+      "path": "skills/wechat-channel/SKILL.md",
+      "description": "微信 (WeChat) 与 OpenClaw 的双向集成通道。基于 Wechaty + PadLocal 实现微信消息的接收和发送，支持私聊、群聊、@提及检测、图片/文件传输。当需要通过微信与",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "af69814d0af62b9a4407e252755dc8db4ff0e1f7",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "wechat-personal-message",
+      "path": "skills/wechat-personal-message/SKILL.md",
+      "description": "微信自动化助手 — 激活微信 → 置顶窗口 → 搜索联系人 → Vision OCR识别 → 进入聊天 → 自动发送。全程本地运行，支持 OCR 视觉反馈校验，可被外部工具调用。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "d574a317e2016859349d017849f861ccef410ec2",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "wechat-pipeline",
+      "path": "skills/wechat-pipeline/SKILL.md",
+      "description": "公众号文章全自动流水线：写作→封面→发布。三段式编排 wechat-article-writer / code-to-image / md2wechat， 每段设断点检查，用户确认后才进入下一段。触发: '公众号创作' '写公众号文章' '公众号发布' '公众号流水线' '发公众号'。 Author: Daniel Li",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "9e94c515a92237c4a1da0e56d2d1bc48ce9b2e93",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "wechat-toolkit",
+      "path": "skills/wechat-toolkit/SKILL.md",
+      "description": "微信公众号一站式工具包 — 集成文章搜索、文章下载、AI洗稿改写、公众号发布四大功能。当用户需要搜索/下载/改写/发布微信公众号文章时使用。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dcd0591e668a878a8e3f640f561da72ea68d81ac",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "weixin-channels-publish",
+      "path": "skills/weixin-channels-publish/SKILL.md",
+      "description": "微信视频号助手网页版视频发布全流程。通过浏览器自动化操控 channels.weixin.qq.com 完成登录检测、扫码登录、上传视频、填写描述和短标题、截图确认后发布或保存草稿。触发场景：用户需要发布视频到视频号、视频号发布、视频号上传视频、发视频号。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "02262c4ef67b43de4622652f0c10a4718ed3715d",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "xhs-skill",
+      "path": "skills/xhs-skill/SKILL.md",
+      "description": "小红书（创作者中心）登录拿 cookies、发布笔记、导出数据的单一入口技能（浏览器交互委托 agent-browser-stealth）",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "d574a317e2016859349d017849f861ccef410ec2",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "xhs-smart-publisher",
+      "path": "skills/xhs-smart-publisher/SKILL.md",
+      "description": "小红书智能发布：内容适配→排版→Playwright自动发布/存草稿。覆盖标题公式(≤20字+emoji+数字)、正文排版(空行分段+emoji点缀)、标签策略(热门+长尾3-8个)、封面规格(3:4竖版1080×1440)、CES算法优化。支持图文笔记和轮播。触发：'发小红书'、'小红书发布'、'xhs",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "8e3aed4ee64ce93d593ef9f10d67ae9f08e2c425",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "xhs-writing-coach",
+      "path": "skills/xhs-writing-coach/SKILL.md",
+      "description": "Coach and generate Xiaohongshu (小红书/RedNote/XHS) note writing. Use when the user wants help writing XHS notes (标题/正文/标签/评论引导/封面文案), improving engagement, or turning raw points…",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "dcd0591e668a878a8e3f640f561da72ea68d81ac",
+      "category_id": "chinese-platform-workflows"
+    },
+    {
+      "skill_id": "youzi-stock-quality-screen",
+      "path": "skills/youzi-stock-quality-screen/SKILL.md",
+      "description": "Use when 按游资标准筛优质股、判断持仓质量、定位主力阶段（五标准+量价四象限+四维共振）。",
+      "authors": [
+        "Daniel Li"
+      ],
+      "creation_commit": "823cff2c0974dc9a9e2168a983703cf979165c82",
+      "category_id": "finance-trading-markets"
+    }
+  ]
+}

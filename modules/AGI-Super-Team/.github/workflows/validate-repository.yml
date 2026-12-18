@@ -1,0 +1,149 @@
+name: Validate Repository
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-repository-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test-and-validate:
+    name: Test and validate repository contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Every npm script resolves its interpreter through scripts/python.sh,
+    # which auto-detects by name. Pin it here so CI runs the 3.12 this job
+    # installs rather than whichever python3.x the runner image happens to
+    # expose first. The action provides `python3.12` on PATH.
+    env:
+      AGI_SUPER_TEAM_PYTHON: python3.12
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Install validation dependencies
+        run: python3.12 -m pip install --requirement requirements-dev.txt
+
+      - name: Verify pinned interpreter has validation deps
+        run: python3.12 -c "import tomllib, yaml, jsonschema"
+
+      - name: Run behavior tests
+        run: npm test
+
+      - name: Enforce repository contracts
+        run: npm run validate:strict
+
+  platform-install-smoke:
+    name: Install every adapter from the packed CLI (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ["ubuntu-latest", "macos-latest", "windows-latest"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Pack and install CLI into an isolated prefix
+        shell: bash
+        run: |
+          set -euo pipefail
+          tarball=$(npm pack --json --ignore-scripts | node -e 'const fs=require("node:fs");const p=JSON.parse(fs.readFileSync(0,"utf8"));const o=Array.isArray(p)?p[0]:Object.values(p)[0];process.stdout.write(o.filename)')
+          prefix="${RUNNER_TEMP}/ast-platform-prefix"
+          npm install --prefix "$prefix" --ignore-scripts "$PWD/$tarball"
+
+      - name: Install and verify all adapters
+        shell: bash
+        run: node tests/platform_install_smoke.mjs "${RUNNER_TEMP}/ast-platform-prefix/node_modules/agi-super-team/bin/agi-super-team.mjs"
+
+  windows-packed-cli-smoke:
+    name: Test packed Windows CLI and primary harnesses (Node ${{ matrix.node-version }})
+    runs-on: windows-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: ["18", "20", "22", "24"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Pack and install CLI into an isolated prefix
+        id: packed-cli
+        shell: pwsh
+        run: |
+          $packOutput = npm pack --json --ignore-scripts | Out-String
+          if ($LASTEXITCODE -ne 0) { throw "npm pack failed with exit code $LASTEXITCODE" }
+          $pack = $packOutput | ConvertFrom-Json
+          $tarball = Join-Path $PWD $pack[0].filename
+          $prefix = Join-Path $env:RUNNER_TEMP "agi-super-team-prefix"
+          npm install --global --prefix $prefix --ignore-scripts $tarball
+          if ($LASTEXITCODE -ne 0) { throw "npm install failed with exit code $LASTEXITCODE" }
+          "shim=$(Join-Path $prefix 'agi-super-team.cmd')" >> $env:GITHUB_OUTPUT
+
+      - name: Run installed Windows CLI smoke
+        shell: pwsh
+        run: node tests/windows_cli_smoke.mjs "${{ steps.packed-cli.outputs.shim }}"
+
+  unix-packed-cli-smoke:
+    name: Test packed ${{ matrix.os }} CLI and primary harnesses (Node ${{ matrix.node-version }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ["ubuntu-latest", "macos-latest"]
+        node-version: ["18", "20", "22", "24"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Pack and install CLI into an isolated prefix
+        id: packed-cli
+        shell: bash
+        run: |
+          set -euo pipefail
+          tarball=$(node -e 'const fs=require("node:fs");const input=fs.readFileSync(0,"utf8");process.stdout.write(JSON.parse(input)[0].filename)' <<< "$(npm pack --json --ignore-scripts)")
+          prefix="${RUNNER_TEMP}/agi-super-team-prefix"
+          npm install --global --prefix "$prefix" --ignore-scripts "$PWD/$tarball"
+          echo "shim=$prefix/bin/agi-super-team" >> "$GITHUB_OUTPUT"
+
+      - name: Smoke Claude Code, Codex, OpenClaw, and Hermes from packed CLI
+        shell: bash
+        run: node tests/windows_cli_smoke.mjs "${{ steps.packed-cli.outputs.shim }}"

@@ -1,0 +1,132 @@
+healthcare-monitor/.venv/
+
+# Generated Skills Atlas output (rebuilt by .github/workflows/pages.yml)
+docs/skills-atlas/
+skills-atlas/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment Variables & Secrets
+.env
+.env.*
+.secrets
+config.json
+secrets.json
+passwords.txt
+auth.json
+auth-profiles.json
+models.json
+openclaw.json
+!config/harness-adapters/openclaw.json
+*.key
+*.pem
+*.p12
+**/chrome-profiles/
+*session*.json
+
+# Logs
+*.log
+logs/
+
+# 例外: 5minbtc 的「已轮转」压缩归档要入库 (按月切分、写后不变, git 友好)
+# 注意: 父目录 logs/ 被排除时, 仅 `!文件` 无效 —— 必须逐级反忽略目录本身
+!skills/5minbtc/logs/
+skills/5minbtc/logs/*
+!skills/5minbtc/logs/archive/
+!skills/5minbtc/logs/archive/*.gz
+
+# Mac
+.DS_Store
+
+# Feishu/Lark specific
+feishu_tokens.json
+user_access_token.json
+tenant_access_token.json
+app_token.json
+# Trash & disabled skills
+skills/.trash/
+skills/disabled/
+
+# Virtual environments (anywhere)
+**/.venv/
+**/venv/
+skills/*/venv/
+skills/polymarket-profit/venv/
+
+# Heavy media (>1MB, keep in external storage)
+skills/*/assets/*.wav
+skills/*/assets/*.mp3
+skills/*/assets/*.mp4
+skills/*/banner.png
+skills/*/promo.gif
+skills/openssf-security
+
+# Large data files
+skills/*/data/*.gz
+skills/*/data/*.zip
+skills/qingyun-api/docs/api-*.md
+
+# Python
+**/__pycache__/
+**/node_modules/
+*.pyc
+skills/mediaclaw/
+skills/openssf-security/
+
+# Browser profiles / Chrome cache (security: cookies, history, login data)
+**/browser-profile/
+**/chrome-user-data/
+**/chrome-profiles/
+**/Default/Cookies
+**/Default/History
+**/Default/Login Data
+**/Default/Network Persistent State
+**/Default/Secure Preferences
+**/BrowserMetrics-*
+**/*.ldb
+**/*.log.lock
+**/Service Worker/CacheStorage
+**/Code Cache/
+
+# XHS / social-media auto-publish transient data
+skills/*/data/
+skills/xhs-skill/data/
+skills/*/login_page.png
+skills/*/xhs_login_qr*.png
+
+# xhs-skill 的运行时辅助模块（被上面的通用 lib/ 规则误伤，需入库才能复现发布包）
+!skills/xhs-skill/lib/
+!skills/xhs-skill/lib/**

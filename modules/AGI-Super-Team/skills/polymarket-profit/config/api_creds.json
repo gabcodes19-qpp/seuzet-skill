@@ -1,0 +1,6 @@
+{
+  "api_key": "YOUR_POLYMARKET_API_KEY",
+  "api_secret": "YOUR_POLYMARKET_API_SECRET",
+  "api_passphrase": "YOUR_POLYMARKET_API_PASSPHRASE",
+  "address": "YOUR_POLYMARKET_WALLET_ADDRESS"
+}

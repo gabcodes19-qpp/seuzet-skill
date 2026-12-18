@@ -1,0 +1,93 @@
+name: Build and deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    # The scheduled run only refreshes star history / repository statistics.
+    # Every 6 hours was buying no freshness anyone consumes and cost ~3 extra
+    # full Pages builds a day, so it now runs weekly with the other Monday job.
+    # The :17 offset avoids the top-of-hour runner queue.
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Validate and build site artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      # Full repository contracts run in validate-repository.yml. Scheduled Pages
+      # refreshes stay site-scoped so unrelated catalog drift cannot block deploys.
+      - name: Run site contracts
+        run: npm run test:site
+
+      - name: Build current repository statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.STAR_HISTORY_TOKEN || github.token }}
+        run: python3 scripts/build_site_data.py
+
+      - name: Build Skills Atlas
+        run: python3 skills-atlas/scripts/build.py --out docs/skills-atlas
+
+      - name: Check Skills Atlas output
+        run: |
+          test -f docs/skills-atlas/index.html
+          test -f docs/skills-atlas/data/index.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          index = json.loads(Path('docs/skills-atlas/data/index.json').read_text(encoding='utf-8'))
+          assert index['stats']['total'] > 0, 'Skills Atlas produced an empty index'
+          print(f"Skills Atlas: {index['stats']['total']} skills, {index['stats']['categories']} categories")
+          PY
+
+      - name: Mark artifact as static
+        run: touch docs/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    name: Deploy last successful artifact
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
