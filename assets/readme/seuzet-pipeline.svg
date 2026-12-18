@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-labelledby="pipeTitle pipeDesc">
+  <title id="pipeTitle">Seuzet workflow</title>
+  <desc id="pipeDesc">Animated six-checkpoint pipeline: Probe, Sync, Plan, Build, Render, QA, with each stage lighting in sequence.</desc>
+  <defs>
+    <linearGradient id="pipeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="1" stop-color="#101017"/>
+    </linearGradient>
+    <linearGradient id="pipeAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d5e"/>
+      <stop offset="0.6" stop-color="#ff7c6b"/>
+      <stop offset="1" stop-color="#ffb199"/>
+    </linearGradient>
+    <pattern id="pipeDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.045"/>
+    </pattern>
+    <clipPath id="pipeClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="166.5" rx="16"/>
+    </clipPath>
+    <style>
+      .pm { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
+      .pl { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 750; }
+      @media (prefers-reduced-motion: reduce) {
+        .pm, .pl { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="166.5" rx="16" fill="url(#pipeBg)" stroke="#22222e"/>
+  <g clip-path="url(#pipeClip)">
+    <rect width="1200" height="168" fill="url(#pipeDots)"/>
+
+    <!-- Header -->
+    <rect x="34" y="16" width="3" height="12" rx="1.5" fill="#ff4d5e"/>
+    <text x="45" y="26" class="pm" font-size="10.5" letter-spacing="1.9" fill="#9aa0ab">SEUZET WORKFLOW · EVERY STEP LEAVES AN ARTIFACT</text>
+    <text x="1166" y="26" text-anchor="end" class="pm" font-size="10" letter-spacing="1.4" fill="#5f6474">6 CHECKPOINTS → QA GATE</text>
+
+    <!-- Stage 01 · PROBE -->
+    <g>
+      <rect x="34" y="42" width="172" height="84" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <text x="48" y="60" class="pm" font-size="9.5" letter-spacing="1.2" fill="#666b7a">01</text>
+      <text x="120" y="84" text-anchor="middle" class="pl" font-size="15" letter-spacing="2.2" fill="#f4f1ea">PROBE</text>
+      <text x="120" y="105" text-anchor="middle" class="pm" font-size="9" fill="#858a9a">ffprobe · bpm · sections</text>
+      <rect x="34" y="42" width="172" height="84" rx="10" fill="#ff4d5e" opacity="0">
+        <animate attributeName="opacity" values="0;0.09;0.09;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="34" y="42" width="172" height="84" rx="10" fill="none" stroke="#ff4d5e" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Stage 02 · SYNC -->
+    <g>
+      <rect x="226" y="42" width="172" height="84" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <text x="240" y="60" class="pm" font-size="9.5" letter-spacing="1.2" fill="#666b7a">02</text>
+      <text x="312" y="84" text-anchor="middle" class="pl" font-size="15" letter-spacing="2.2" fill="#f4f1ea">SYNC</text>
+      <text x="312" y="105" text-anchor="middle" class="pm" font-size="9" fill="#858a9a">beat grid · anchors</text>
+      <rect x="226" y="42" width="172" height="84" rx="10" fill="#ff4d5e" opacity="0">
+        <animate attributeName="opacity" values="0;0.09;0.09;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="226" y="42" width="172" height="84" rx="10" fill="none" stroke="#ff4d5e" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Stage 03 · PLAN -->
+    <g>
+      <rect x="418" y="42" width="172" height="84" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <text x="432" y="60" class="pm" font-size="9.5" letter-spacing="1.2" fill="#666b7a">03</text>
+      <text x="504" y="84" text-anchor="middle" class="pl" font-size="15" letter-spacing="2.2" fill="#f4f1ea">PLAN</text>
+      <text x="504" y="105" text-anchor="middle" class="pm" font-size="9" fill="#858a9a">direction card · shots</text>
+      <rect x="418" y="42" width="172" height="84" rx="10" fill="#ff4d5e" opacity="0">
+        <animate attributeName="opacity" values="0;0.09;0.09;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="418" y="42" width="172" height="84" rx="10" fill="none" stroke="#ff4d5e" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Stage 04 · BUILD -->
+    <g>
+      <rect x="610" y="42" width="172" height="84" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <text x="624" y="60" class="pm" font-size="9.5" letter-spacing="1.2" fill="#666b7a">04</text>
+      <text x="696" y="84" text-anchor="middle" class="pl" font-size="15" letter-spacing="2.2" fill="#f4f1ea">BUILD</text>
+      <text x="696" y="105" text-anchor="middle" class="pm" font-size="9" fill="#858a9a">type · camera · vfx · sfx</text>
+      <rect x="610" y="42" width="172" height="84" rx="10" fill="#ff4d5e" opacity="0">
+        <animate attributeName="opacity" values="0;0.09;0.09;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="610" y="42" width="172" height="84" rx="10" fill="none" stroke="#ff4d5e" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="4.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Stage 05 · RENDER -->
+    <g>
+      <rect x="802" y="42" width="172" height="84" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <text x="816" y="60" class="pm" font-size="9.5" letter-spacing="1.2" fill="#666b7a">05</text>
+      <text x="888" y="84" text-anchor="middle" class="pl" font-size="15" letter-spacing="2.2" fill="#f4f1ea">RENDER</text>
+      <text x="888" y="105" text-anchor="middle" class="pm" font-size="9" fill="#858a9a">export · label every bake</text>
+      <rect x="802" y="42" width="172" height="84" rx="10" fill="#ff4d5e" opacity="0">
+        <animate attributeName="opacity" values="0;0.09;0.09;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="802" y="42" width="172" height="84" rx="10" fill="none" stroke="#ff4d5e" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Stage 06 · QA -->
+    <g>
+      <rect x="994" y="42" width="172" height="84" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <text x="1008" y="60" class="pm" font-size="9.5" letter-spacing="1.2" fill="#666b7a">06</text>
+      <text x="1080" y="84" text-anchor="middle" class="pl" font-size="15" letter-spacing="2.2" fill="#f4f1ea">QA</text>
+      <text x="1080" y="105" text-anchor="middle" class="pm" font-size="9" fill="#858a9a">sheets · metrics · loudness</text>
+      <rect x="994" y="42" width="172" height="84" rx="10" fill="#ff4d5e" opacity="0">
+        <animate attributeName="opacity" values="0;0.09;0.09;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="7.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="994" y="42" width="172" height="84" rx="10" fill="none" stroke="#ff4d5e" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.13;0.165;1" dur="9s" begin="7.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Chevrons -->
+    <g fill="none" stroke="#4a4d5d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M214 78 L219 84 L214 90"/>
+      <path d="M406 78 L411 84 L406 90"/>
+      <path d="M598 78 L603 84 L598 90"/>
+      <path d="M790 78 L795 84 L790 90"/>
+      <path d="M982 78 L987 84 L982 90"/>
+    </g>
+
+    <!-- Progress rail -->
+    <rect x="34" y="146" width="1132" height="3" rx="1.5" fill="#1d1d28"/>
+    <rect x="34" y="146" width="0" height="3" rx="1.5" fill="url(#pipeAccent)">
+      <animate attributeName="width" values="0;1132" dur="9s" repeatCount="indefinite" calcMode="linear"/>
+    </rect>
+    <rect x="1159" y="140.5" width="14" height="14" rx="2" fill="#ff4d5e" opacity="0.9" transform="rotate(45 1166 147.5)">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="9s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

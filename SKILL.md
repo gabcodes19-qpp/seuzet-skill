@@ -30,10 +30,20 @@ nothing is claimed as finished until it has been probed, watched and measured.
    - camera / 3D / VFX / color → `playbooks/camera-vfx-and-compositing.md`
    - music / SFX / mix → `playbooks/audio-sfx-and-beat-sync.md`
    - export to another tool → `playbooks/format-bridges.md`
-4. `INDEX.md` for the exact source file behind any capability.
-5. `upgrades/README.md` for executable curves, rigs, impact kit, FFmpeg looks and QA tools.
+4. Route through the closest domain sub-index in `indexes/` first (each opens with the playbooks,
+   upgrades and entry files for that domain, then exact source paths):
+   - velocity / speed graphs / camera / VFX / color → `indexes/motion.md`
+   - kinetic typography / lyrics / captions → `indexes/typography.md`
+   - After Effects automation, expressions, MCP → `indexes/after-effects.md`
+   - CapCut / JianYing drafts & control → `indexes/capcut.md`
+   - AbsentMotion / Alight XML & scene fixtures → `indexes/absentmotion.md`
+   - FFmpeg / audio / contact-sheet QA / export → `indexes/ffmpeg-audio-qa.md`
+5. `INDEX.md` (or `INDEX.json`) as the full fallback when the domain is unclear or the file is not
+   in a curated domain list.
+6. `upgrades/README.md` for executable curves, rigs, impact kit, FFmpeg looks and QA tools.
 
-Do not read all 26 modules. Route. `INDEX.md` maps capability → path.
+Do not read all 26 modules. Route. Start from the domain sub-index; `INDEX.md` still maps every
+capability → exact path.
 
 ## 1. Mandatory workflow
 
@@ -228,10 +238,13 @@ deliver MP4 + contact sheet QA. Style: hard cuts, warm halation, mono captions.
 ```
 SKILL.md                  this file
 AGENTS.md / CLAUDE.md / GEMINI.md   cross-agent entrypoints
-INDEX.md / INDEX.json     capability → exact file routing
+indexes/                  six lean domain sub-indexes — route here first
+INDEX.md / INDEX.json     full capability → exact file routing (fallback)
 playbooks/                six master guides
 upgrades/                 non-destructive enhanced code + specs
 modules/                  all 26 repositories, verbatim
+assets/readme/            animated SVG diagrams used in README
 MERGE_MANIFEST.md / .json provenance and 0-file-drop proof
-tools/                    index builder and verification scripts
+tools/                    index, sub-index and manifest builders
+tests/                    fast smoke test (syntax, JSON, SVG, CLI demo)
 ```

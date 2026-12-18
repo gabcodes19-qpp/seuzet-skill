@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="engTitle engDesc">
+  <title id="engTitle">Seuzet target engines</title>
+  <desc id="engDesc">Five routed engines: Remotion, After Effects, CapCut and JianYing, AbsentMotion and Alight Motion, and FFmpeg.</desc>
+  <defs>
+    <linearGradient id="engBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="1" stop-color="#101017"/>
+    </linearGradient>
+    <linearGradient id="engBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d5e"/>
+      <stop offset="1" stop-color="#ff8a75"/>
+    </linearGradient>
+    <pattern id="engDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.045"/>
+    </pattern>
+    <clipPath id="engClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="188.5" rx="16"/>
+    </clipPath>
+    <style>
+      .em { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; }
+      .el { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 750; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="188.5" rx="16" fill="url(#engBg)" stroke="#22222e"/>
+  <g clip-path="url(#engClip)">
+    <rect width="1200" height="190" fill="url(#engDots)"/>
+
+    <!-- Header -->
+    <rect x="34" y="17" width="3" height="12" rx="1.5" fill="#ff4d5e"/>
+    <text x="45" y="27" class="em" font-size="10.5" letter-spacing="1.9" fill="#9aa0ab">TARGET ENGINES · FIVE ROUTES, ONE SKILL</text>
+    <text x="1166" y="27" text-anchor="end" class="em" font-size="10" letter-spacing="1.4" fill="#5f6474">EDITABLE PROJECT OR LABELLED BAKE</text>
+
+    <!-- 01 Remotion -->
+    <g>
+      <rect x="34" y="44" width="212" height="114" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <rect x="50" y="61" width="28" height="3" rx="1.5" fill="url(#engBar)"/>
+      <text x="50" y="94" class="el" font-size="16" fill="#f4f1ea">Remotion</text>
+      <text x="50" y="112" class="em" font-size="9.2" fill="#858a9a">React → exact frames</text>
+      <!-- frame strip -->
+      <g>
+        <rect x="50" y="128" width="16" height="14" rx="2.5" fill="#f4f1ea" opacity="0.18">
+          <animate attributeName="opacity" values="0.18;0.8;0.18" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="70" y="128" width="16" height="14" rx="2.5" fill="#f4f1ea" opacity="0.18">
+          <animate attributeName="opacity" values="0.18;0.8;0.18" dur="2.4s" begin="0.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="90" y="128" width="16" height="14" rx="2.5" fill="#ff4d5e" opacity="0.45">
+          <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="110" y="128" width="16" height="14" rx="2.5" fill="#f4f1ea" opacity="0.18">
+          <animate attributeName="opacity" values="0.18;0.8;0.18" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="130" y="128" width="16" height="14" rx="2.5" fill="#f4f1ea" opacity="0.18">
+          <animate attributeName="opacity" values="0.18;0.8;0.18" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+        </rect>
+        <text x="230" y="139" text-anchor="end" class="em" font-size="9" fill="#5f6474">60fps</text>
+      </g>
+    </g>
+
+    <!-- 02 After Effects -->
+    <g>
+      <rect x="264" y="44" width="212" height="114" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <rect x="280" y="61" width="28" height="3" rx="1.5" fill="url(#engBar)"/>
+      <text x="280" y="94" class="el" font-size="16" fill="#f4f1ea">After Effects</text>
+      <text x="280" y="112" class="em" font-size="9.2" fill="#858a9a">ExtendScript · MCP</text>
+      <!-- motion curve -->
+      <path d="M282 139 C316 139 306 128 344 128" fill="none" stroke="#f4f1ea" stroke-opacity="0.28" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M282 139 C316 139 306 128 344 128" fill="none" stroke="#ff4d5e" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="100" stroke-dashoffset="100" pathLength="100">
+        <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.5;1" dur="3.6s" repeatCount="indefinite"/>
+      </path>
+      <rect x="278" y="134.5" width="9" height="9" rx="1.5" transform="rotate(45 282.5 139)" fill="#0b0b10" stroke="#f4f1ea" stroke-width="1.5"/>
+      <rect x="340" y="123.5" width="9" height="9" rx="1.5" transform="rotate(45 344.5 128)" fill="#ff4d5e">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="460" y="139" text-anchor="end" class="em" font-size="9" fill="#5f6474">.jsx</text>
+    </g>
+
+    <!-- 03 CapCut / JianYing -->
+    <g>
+      <rect x="494" y="44" width="212" height="114" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <rect x="510" y="61" width="28" height="3" rx="1.5" fill="url(#engBar)"/>
+      <text x="510" y="94" class="el" font-size="16" fill="#f4f1ea">CapCut / JianYing</text>
+      <text x="510" y="112" class="em" font-size="9.2" fill="#858a9a">desktop · draft JSON</text>
+      <!-- timeline lanes -->
+      <rect x="510" y="126" width="48" height="7" rx="2" fill="#f4f1ea" opacity="0.22"/>
+      <rect x="562" y="126" width="74" height="7" rx="2" fill="#f4f1ea" opacity="0.14"/>
+      <rect x="510" y="137" width="84" height="7" rx="2" fill="#ff4d5e" opacity="0.62"/>
+      <rect x="598" y="137" width="40" height="7" rx="2" fill="#f4f1ea" opacity="0.14"/>
+      <line x1="544" y1="122" x2="544" y2="148" stroke="#f4f1ea" stroke-width="1.4">
+        <animate attributeName="x1" values="536;636;536" keyTimes="0;0.5;1" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="536;636;536" keyTimes="0;0.5;1" dur="5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- 04 AbsentMotion / AM -->
+    <g>
+      <rect x="724" y="44" width="212" height="114" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <rect x="740" y="61" width="28" height="3" rx="1.5" fill="url(#engBar)"/>
+      <text x="740" y="94" class="el" font-size="16" fill="#f4f1ea">AbsentMotion / AM</text>
+      <text x="740" y="112" class="em" font-size="9.2" fill="#858a9a">Alight XML · .absproj</text>
+      <!-- keyframe diamonds -->
+      <g>
+        <rect x="744" y="131" width="11" height="11" rx="2" transform="rotate(45 749.5 136.5)" fill="#f4f1ea" opacity="0.25"/>
+        <rect x="774" y="126.5" width="11" height="11" rx="2" transform="rotate(45 779.5 132)" fill="#ff4d5e" opacity="0.7">
+          <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="804" y="131" width="11" height="11" rx="2" transform="rotate(45 809.5 136.5)" fill="#f4f1ea" opacity="0.25"/>
+        <rect x="834" y="126.5" width="11" height="11" rx="2" transform="rotate(45 839.5 132)" fill="#f4f1ea" opacity="0.25"/>
+        <line x1="745" y1="142" x2="852" y2="142" stroke="#f4f1ea" stroke-opacity="0.14" stroke-width="1.2"/>
+      </g>
+      <text x="920" y="139" text-anchor="end" class="em" font-size="9" fill="#5f6474">mobile</text>
+    </g>
+
+    <!-- 05 FFmpeg -->
+    <g>
+      <rect x="954" y="44" width="212" height="114" rx="10" fill="#111118" stroke="#2a2a38"/>
+      <rect x="970" y="61" width="28" height="3" rx="1.5" fill="url(#engBar)"/>
+      <text x="970" y="94" class="el" font-size="16" fill="#f4f1ea">FFmpeg</text>
+      <text x="970" y="112" class="em" font-size="9.2" fill="#858a9a">probe · grade · mix</text>
+      <!-- waveform bars -->
+      <g fill="#f4f1ea" opacity="0.55">
+        <rect x="970" y="132" width="4" height="14" rx="1.5"><animate attributeName="height" values="6;15;8;14;6" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="138;127;136;128;138" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="979" y="132" width="4" height="14" rx="1.5" fill="#ff4d5e"><animate attributeName="height" values="16;7;15;9;16" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="126;136;127;134;126" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="988" y="132" width="4" height="14" rx="1.5"><animate attributeName="height" values="9;17;6;16;9" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="134;125;138;126;134" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="997" y="132" width="4" height="14" rx="1.5"><animate attributeName="height" values="17;8;18;6;17" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="125;136;124;138;125" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="1006" y="132" width="4" height="14" rx="1.5" fill="#ff4d5e"><animate attributeName="height" values="7;16;8;15;7" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="137;126;136;127;137" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="1015" y="132" width="4" height="14" rx="1.5"><animate attributeName="height" values="15;6;17;8;15" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="127;138;125;136;127" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="1024" y="132" width="4" height="14" rx="1.5"><animate attributeName="height" values="8;14;6;16;8" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="136;128;138;126;136" dur="1.8s" repeatCount="indefinite"/></rect>
+        <rect x="1033" y="132" width="4" height="14" rx="1.5"><animate attributeName="height" values="14;18;9;7;14" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="128;124;134;137;128" dur="1.8s" repeatCount="indefinite"/></rect>
+      </g>
+      <text x="1150" y="139" text-anchor="end" class="em" font-size="9" fill="#5f6474">CLI</text>
+    </g>
+  </g>
+</svg>
