@@ -1,0 +1,66 @@
+{
+  "name": "gainmotion",
+  "version": "1.14.0",
+  "description": "Categorized collection of code-driven Motion Text, Preset Edit, and Product Launch skills, portable video engines, and visual QA playbooks for AI coding agents.",
+  "author": {
+    "name": "FenomanSKY",
+    "url": "https://github.com/FenomanSKY"
+  },
+  "homepage": "https://github.com/FenomanSKY/Gainmotion",
+  "repository": "https://github.com/FenomanSKY/Gainmotion",
+  "license": "LicenseRef-Gainmotion-Non-Resale",
+  "keywords": [
+    "skills",
+    "motion-graphics",
+    "motion-text",
+    "preset-edit",
+    "product-launch",
+    "saas-product-launch",
+    "kinetic-typography",
+    "vscode-oled",
+    "poetic-lyric",
+    "os-world-lyric",
+    "kinetic-3d-sculpture",
+    "editorial-loop-lyric",
+    "desktop-atlas-lyric",
+    "noir-halation-lyric",
+    "social-ui-edit",
+    "cobalt-paper-pop",
+    "scrapbook-voyage-edit",
+    "polaroid-edit",
+    "opengl",
+    "video-generation",
+    "ffmpeg",
+    "python"
+  ],
+  "skills": "./skills/",
+  "hooks": {},
+  "interface": {
+    "displayName": "Gainmotion",
+    "shortDescription": "Code-driven Motion Text, Preset Edit, and Product Launch video skills, engines, and QA workflows for AI agents",
+    "longDescription": "Install Gainmotion to unlock categorized, portable video production skills — Category 1 Motion Text (#01 motion-text, #02 vscode-oled-lyric, #03 poetic-spotlight-lyric, #04 os-world-lyric, #06 kinetic-3d-sculpture, #09 editorial-loop-lyric, #10 desktop-atlas-lyric, #11 noir-halation-lyric), Category 2 Preset Edit (#05 social-ui-edit, #07 cobalt-paper-pop, #12 scrapbook-voyage-edit), and Category 3 Product Launch (#08 saas-product-launch) — complete with OpenGL 3.3 and CPU engines, 5-world 3D punk-zine scrapbook voyage presets with bundled soundtrack, 35mm darkroom noir halation & real-cinema panchromatic grading, auto-theme 6-world code-only procedural loops, 12-world desktop/vector-atlas/living-broadsheet engines, 38 frame-sampled curves, fluid PCHIP 3D Polaroid galleries, minimalist 9-scene SaaS launch commercials, zero-pause C² camera physics, and automated visual QA.",
+    "developerName": "FenomanSKY",
+    "category": "Creative Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Launch the interactive Gainmotion picker ($gainmotion) so I can choose between Motion Text, Preset Edit, and Product Launch styles.",
+      "Use the motion-text skill to create a 3D VSCode-style kinetic lyric video from my audio file.",
+      "Use the vscode-oled-lyric skill to create an authentic macro-OLED VS Code coding lyric video with IntelliSense and Integrated Terminal outro.",
+      "Use the poetic-spotlight-lyric skill to create a one-take poetic serif lyric video with a sweeping golden spotlight and atmospheric A24 bokeh worlds.",
+      "Use the os-world-lyric skill to create an interactive 10-scene 3D OS world lyric video with OpenGL 3.3 and 6x full-shutter motion blur.",
+      "Use the kinetic-3d-sculpture skill to create a 60 fps zero-pause one-take 3D extruded kinetic typography sculpture lyric video with OpenGL 3.3, 6x shutter blur, and optical lens flares.",
+      "Use the social-ui-edit skill to create a 60 fps viral phone/social-UI portrait montage preset from my photos, short clips, and audio.",
+      "Use the cobalt-paper-pop skill to create a 60 fps Y2K Cobalt Paper-Pop & persistent 3D Polaroid preset edit from my portraits and audio.",
+      "Use the saas-product-launch skill to create a 60 fps minimalist 9-scene 16:9 SaaS product launch commercial from my brand manifest, logo, and voiceover.",
+      "Use the editorial-loop-lyric skill to create a 60 fps seamless 7-act theatrical editorial kinetic lyric loop with automatic lyric-driven theme & 6 code-only concept worlds.",
+      "Use the desktop-atlas-lyric skill to create a 60 fps 12-scene multi-world desktop OS, vector cartographic atlas, and living broadsheet lyric video with OpenGL 3.3 and PCHIP splines.",
+      "Use the noir-halation-lyric skill to create a 60 fps hybrid 2D-on-footage / sculptural 3D-in-void 35mm darkroom noir halation lyric film with 3D monoliths, hollow 'O' portal fly-throughs, glow-in-the-dark cyan & champagne-rose halation, and tidy negative-space 2D prints on real cinema footage.",
+      "Use the scrapbook-voyage-edit skill to create a 60 fps 16:9 one-take 3D punk-zine scrapbook voyage photo-story edit with its bundled default soundtrack across 5 tactile collage worlds (love letter desk, cobalt sky airplane, ocean sailboat/lighthouse, sunset pop-up city & golden velvet 3D cutout finale) from my 6 portraits."
+    ],
+    "websiteURL": "https://github.com/FenomanSKY/Gainmotion"
+  }
+}

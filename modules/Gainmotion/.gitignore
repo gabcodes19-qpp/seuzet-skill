@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.runtime/
+.pytest_cache/
+
+# Render temporary & preview dumps
+*.video_only.mp4
+*.rendering.mp4
+previews/
+tmp/
+.tmp/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Never commit secrets or credentials
+.env
+.env.*
+Secrets/
+secrets/
+*.pem
+*.key
