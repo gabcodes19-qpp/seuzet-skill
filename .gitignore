@@ -1,0 +1,9 @@
+# Seuzet — ignore rules
+# Local archives and OS noise only. Nothing in modules/ is ignored.
+*.zip
+*.7z
+*.tar
+*.tar.gz
+.DS_Store
+Thumbs.db
+desktop.ini
