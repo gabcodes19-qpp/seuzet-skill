@@ -1,0 +1,323 @@
+{
+  "hyperframes-skill/batch": {
+    "positional": [
+      "rows"
+    ],
+    "required": [
+      "output",
+      "rows",
+      "template"
+    ],
+    "args": {
+      "codec": {
+        "cli": "--codec",
+        "type": "string"
+      },
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "encoding": {
+        "cli": "--encoding",
+        "type": "string"
+      },
+      "failFast": {
+        "cli": "--fail-fast",
+        "type": "boolean"
+      },
+      "fit": {
+        "cli": "--fit",
+        "type": "boolean"
+      },
+      "font": {
+        "cli": "--font",
+        "type": "string"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      },
+      "kit": {
+        "cli": "--kit",
+        "type": "string"
+      },
+      "nameField": {
+        "cli": "--name-field",
+        "type": "string"
+      },
+      "output": {
+        "cli": "--output",
+        "type": "string"
+      },
+      "overwrite": {
+        "cli": "--overwrite",
+        "type": "boolean"
+      },
+      "quality": {
+        "cli": "--quality",
+        "type": "integer"
+      },
+      "rows": {
+        "cli": "<rows>",
+        "type": "string"
+      },
+      "template": {
+        "cli": "--template",
+        "type": "string"
+      },
+      "timeout": {
+        "cli": "--timeout",
+        "type": "number"
+      },
+      "workers": {
+        "cli": "--workers",
+        "type": "integer|auto"
+      }
+    }
+  },
+  "hyperframes-skill/doctor": {
+    "positional": [],
+    "required": [],
+    "args": {
+      "chromiumProbe": {
+        "cli": "--no-chromium-probe",
+        "type": "boolean"
+      },
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      }
+    }
+  },
+  "hyperframes-skill/preview": {
+    "positional": [
+      "scene_dir"
+    ],
+    "required": [
+      "output",
+      "scene_dir"
+    ],
+    "args": {
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "fps": {
+        "cli": "--fps",
+        "type": "integer"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      },
+      "maxDuration": {
+        "cli": "--max-duration",
+        "type": "number"
+      },
+      "output": {
+        "cli": "--output",
+        "type": "string"
+      },
+      "overwrite": {
+        "cli": "--overwrite",
+        "type": "boolean"
+      },
+      "scene_dir": {
+        "cli": "<scene_dir>",
+        "type": "string"
+      },
+      "timeout": {
+        "cli": "--timeout",
+        "type": "number"
+      },
+      "workers": {
+        "cli": "--workers",
+        "type": "integer|auto"
+      }
+    }
+  },
+  "hyperframes-skill/probe": {
+    "positional": [
+      "file"
+    ],
+    "required": [
+      "file"
+    ],
+    "args": {
+      "alpha": {
+        "cli": "--alpha",
+        "type": "boolean"
+      },
+      "countFrames": {
+        "cli": "--no-count-frames",
+        "type": "boolean"
+      },
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "file": {
+        "cli": "<file>",
+        "type": "string"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      },
+      "sample": {
+        "cli": "--sample",
+        "type": "string[]"
+      }
+    }
+  },
+  "hyperframes-skill/render": {
+    "positional": [
+      "scene_dir"
+    ],
+    "required": [
+      "output",
+      "scene_dir"
+    ],
+    "args": {
+      "codec": {
+        "cli": "--codec",
+        "type": "string"
+      },
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "ffmpegSkill": {
+        "cli": "--ffmpeg-skill",
+        "type": "string"
+      },
+      "fps": {
+        "cli": "--fps",
+        "type": "string"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      },
+      "output": {
+        "cli": "--output",
+        "type": "string"
+      },
+      "overwrite": {
+        "cli": "--overwrite",
+        "type": "boolean"
+      },
+      "quality": {
+        "cli": "--quality",
+        "type": "integer"
+      },
+      "scene_dir": {
+        "cli": "<scene_dir>",
+        "type": "string"
+      },
+      "segments": {
+        "cli": "--segments",
+        "type": "boolean"
+      },
+      "timeout": {
+        "cli": "--timeout",
+        "type": "number"
+      },
+      "workers": {
+        "cli": "--workers",
+        "type": "integer|auto"
+      }
+    }
+  },
+  "hyperframes-skill/scene": {
+    "positional": [
+      "request"
+    ],
+    "required": [
+      "output",
+      "request"
+    ],
+    "args": {
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      },
+      "output": {
+        "cli": "--output",
+        "type": "string"
+      },
+      "overwrite": {
+        "cli": "--overwrite",
+        "type": "boolean"
+      },
+      "request": {
+        "cli": "<request>",
+        "type": "string"
+      }
+    }
+  },
+  "hyperframes-skill/template": {
+    "positional": [
+      "name"
+    ],
+    "required": [],
+    "args": {
+      "dryRun": {
+        "cli": "--dry-run",
+        "type": "boolean"
+      },
+      "fit": {
+        "cli": "--fit",
+        "type": "boolean"
+      },
+      "font": {
+        "cli": "--font",
+        "type": "string"
+      },
+      "gallery": {
+        "cli": "--gallery",
+        "type": "boolean"
+      },
+      "json": {
+        "cli": "--json",
+        "type": "boolean"
+      },
+      "kit": {
+        "cli": "--kit",
+        "type": "string"
+      },
+      "list": {
+        "cli": "--list",
+        "type": "boolean"
+      },
+      "name": {
+        "cli": "<name>",
+        "type": "string"
+      },
+      "output": {
+        "cli": "--output",
+        "type": "string"
+      },
+      "overwrite": {
+        "cli": "--overwrite",
+        "type": "boolean"
+      },
+      "set": {
+        "cli": "--set",
+        "type": "string[]"
+      },
+      "values": {
+        "cli": "--values",
+        "type": "string"
+      }
+    }
+  }
+}
